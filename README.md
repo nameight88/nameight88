@@ -7,15 +7,15 @@ Java/Spring으로 업무 시스템을 만드는 웹 개발자입니다.<br>
 
 ## 연구
 
-### LLM 보안 패치의 기능 부작용
+### 코드 외부 의존성과 LLM 보안 패치의 기능 부작용에 관한 연구
 
-2026 · [KCI에서 논문 보기](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003394251)
+정진영, **남다윗(교신저자)** · 융합보안논문지 제26권 제4호, 2026 · [DOI](https://doi.org/10.33778/kcsa.2026.26.4.171) · [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003394251)
 
 > LLM이 취약점을 고치면서 멀쩡하던 기능을 깨뜨리지는 않을까?
 
-- **실험**: 전자정부 표준프레임워크 웹 앱에 OWASP 기반 취약점을 넣고, 여러 LLM의 패치를 비교
+- **실험**: 전자정부 표준프레임워크 웹 앱에 OWASP 기반 취약점 7개를 넣고, LLM 3종의 패치를 126회 비교
 - **평가**: 취약점이 막혔는지와 기존 기능이 동작하는지를 따로 채점
-
+- **결과**: 수정의 정답이 파일 밖에 있는 취약점은 패치의 78%가 기능을 깨뜨렸고, 파일 안에서 끝나는 취약점은 0%
 
 ## 금융 AI 프로젝트
 
